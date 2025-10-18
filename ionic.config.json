@@ -1,0 +1,7 @@
+{
+  "name": "ilkuygulama",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
